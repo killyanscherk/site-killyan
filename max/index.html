@@ -15,8 +15,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101010">
   <meta name="robots" content="noindex">
-  <meta name="description" content="Use o cupom KI na Max Titanium.">
-  <title>Use o cupom KI | Max Titanium</title>
+  <meta name="description" content="Use o cupom Ki na Max Titanium.">
+  <title>Use o cupom Ki | Max Titanium</title>
   <link rel="icon" type="image/png" href="/links-assets/favicon.png">
   <style>
     :root { color-scheme: dark; --background: #101010; --text: #f5f3ee; --muted: #b8b6b0; --yellow: #ffc700; }
@@ -68,11 +68,12 @@
     @media (prefers-reduced-motion: reduce) {
       .p, .ticket, .rodape, .barra i { animation-duration: .01s; animation-delay: 0s; }
     }
+    .tag { display: inline-block; font-size: .62em; margin-right: .14em; vertical-align: .12em; letter-spacing: 0; }
   </style>
 </head>
 <body>
   <main class="palco">
-    <h1 class="titulo"><span class="p">Use</span> <span class="p">o</span> <span class="p">cupom</span><br><span class="ticket">KI</span></h1>
+    <h1 class="titulo"><span class="p">Use</span> <span class="p">o</span> <span class="p">cupom</span><br><span class="ticket"><span class="tag" aria-hidden="true">🏷️</span>Ki</span></h1>
     <div class="rodape">
       <img class="logo" src="max-logo.png" width="286" height="88" alt="Max Titanium">
       <span class="status" id="status">Indo para a loja…</span>
@@ -88,8 +89,8 @@
 
       // Tenta copiar o cupom (funciona se o clique no Linktree já não tiver copiado)
       if (navigator.clipboard) {
-        navigator.clipboard.writeText('KI').then(function () {
-          status.innerHTML = 'Cupom <b>KI</b> copiado. Indo para a loja…';
+        navigator.clipboard.writeText('Ki').then(function () {
+          status.innerHTML = 'Cupom <b>Ki</b> copiado. Indo para a loja…';
         }).catch(function () {});
       }
 
@@ -101,7 +102,7 @@
 
       gtag('event', 'redirecionamento_parceiro', {
         parceiro: 'max_titanium',
-        cupom: 'KI',
+        cupom: 'Ki',
         transport_type: 'beacon'
       });
 
